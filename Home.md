@@ -1,0 +1,2 @@
+### How to generate manpages
+In the `man` directory, create a `.ronn` file having a name pattern like `uffizzi-{command-name}` (for example, `uffizzi-project-compose`) and run `bundle exec ronn --roff man/{filename}.ronn` 
